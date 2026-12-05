@@ -1,5 +1,7 @@
 money = 0
-MoneyPerClick = 1
-def onClick():
+moneyPerClick = 1
+def onClick()-> int:  # возращает какое количство денег прибавилось
     money += moneyPerClick
     print(money)
+def multiplier(plier)-> None:   #функция чтобы увеличить множитель, в аргумент количество на какое умножить
+    MoneyPerClick *= plier
